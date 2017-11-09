@@ -2,7 +2,7 @@ A microservice is created as a **.NET Core 2.0** class library, with a namespace
 
 # Project settings
 
-* The name of the assembly, and also the top-level namespace of the assembly, must end with **the name of the service**, e.g., "Troubleshooting.Calculator" or "GateKeeper.Generator".
+* The name of the assembly, and also the top-level namespace of the assembly, must end with **the name of the service**, e.g., "Troubleshooting.Calculator" or "Troubleshooting.Generator".
 * The Output/Debugging information setting, on the Build page of the project properties, under Advanced, must be set to **full**.
 * A **post-build event** must be added to copy the service assembly to the appropriate location, on build, for testing with the host console/REPL. The post-build event command line, to be executed on successful build, should therefore be an appropriately modified version of the following:
 
