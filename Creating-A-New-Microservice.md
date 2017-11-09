@@ -1,4 +1,4 @@
-A microservice is created as a **.NET Standard 2.0** class library, with a namespace underneath **Troubleshooting.***. However, the following must also be true of all microservices:
+A microservice is created as a **.NET Core 2.0** class library, with a namespace underneath **Troubleshooting.***. However, the following must also be true of all microservices:
 
 # Project settings
 
